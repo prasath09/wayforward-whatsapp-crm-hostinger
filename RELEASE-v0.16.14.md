@@ -1,0 +1,3 @@
+# v0.16.14 STAGING — WhatsApp CRM frontend
+Upload contents to existing wayforward-whatsapp-crm-hostinger main branch after saving rollback commit. Retain Dockerfile, port 80, current HTTPS public origins and runtime configuration. Requires backend v0.16.14. Main CRM frontend unchanged.
+Admin Settings includes Meta-approved template selection, customer consent check, positional body variables, preview and explicit send confirmation. Existing saved text functionality unchanged. Header shows backend-reported mode. Mobile read-only synchronization remains deferred. Browser and live Meta tests pending.
